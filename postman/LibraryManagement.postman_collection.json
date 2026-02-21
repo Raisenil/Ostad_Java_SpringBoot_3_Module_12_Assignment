@@ -1,0 +1,172 @@
+{
+  "info": {
+    "name": "Library Management API",
+    "_postman_id": "library-management-collection",
+    "description": "Collection for the Library Management Spring Boot API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Seed - Add Books",
+      "item": [
+        {
+          "name": "Add Book - 1 Effective Java",
+          "request": {
+            "method": "POST",
+            "header": [
+              { "key": "Content-Type", "value": "application/json" }
+            ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Effective Java\",\n  \"author\": \"Joshua Bloch\",\n  \"publication\": \"Prentice Hall\",\n  \"publicationYear\": 2018,\n  \"availableCopies\": 5,\n  \"genre\": \"NON_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 2 Clean Code",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Clean Code\",\n  \"author\": \"Robert C. Martin\",\n  \"publication\": \"Prentice Hall\",\n  \"publicationYear\": 2008,\n  \"availableCopies\": 3,\n  \"genre\": \"NON_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 3 The Hobbit",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"The Hobbit\",\n  \"author\": \"J.R.R. Tolkien\",\n  \"publication\": \"George Allen & Unwin\",\n  \"publicationYear\": 1937,\n  \"availableCopies\": 7,\n  \"genre\": \"FANTASY\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 4 Dune",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Dune\",\n  \"author\": \"Frank Herbert\",\n  \"publication\": \"Chilton Books\",\n  \"publicationYear\": 1965,\n  \"availableCopies\": 4,\n  \"genre\": \"SCIENCE_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 5 To Kill a Mockingbird",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"To Kill a Mockingbird\",\n  \"author\": \"Harper Lee\",\n  \"publication\": \"J.B. Lippincott & Co.\",\n  \"publicationYear\": 1960,\n  \"availableCopies\": 6,\n  \"genre\": \"FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 6 The Pragmatic Programmer",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"The Pragmatic Programmer\",\n  \"author\": \"Andrew Hunt and David Thomas\",\n  \"publication\": \"Addison-Wesley\",\n  \"publicationYear\": 1999,\n  \"availableCopies\": 2,\n  \"genre\": \"NON_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 7 Neuromancer",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Neuromancer\",\n  \"author\": \"William Gibson\",\n  \"publication\": \"Ace Books\",\n  \"publicationYear\": 1984,\n  \"availableCopies\": 3,\n  \"genre\": \"SCIENCE_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 8 Harry Potter and the Sorcerer's Stone",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Harry Potter and the Sorcerer's Stone\",\n  \"author\": \"J.K. Rowling\",\n  \"publication\": \"Bloomsbury\",\n  \"publicationYear\": 1997,\n  \"availableCopies\": 12,\n  \"genre\": \"FANTASY\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 9 Sapiens",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"Sapiens: A Brief History of Humankind\",\n  \"author\": \"Yuval Noah Harari\",\n  \"publication\": \"Harper\",\n  \"publicationYear\": 2011,\n  \"availableCopies\": 8,\n  \"genre\": \"NON_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        },
+        {
+          "name": "Add Book - 10 The Martian",
+          "request": {
+            "method": "POST",
+            "header": [ { "key": "Content-Type", "value": "application/json" } ],
+            "body": { "mode": "raw", "raw": "{\n  \"title\": \"The Martian\",\n  \"author\": \"Andy Weir\",\n  \"publication\": \"Crown\",\n  \"publicationYear\": 2011,\n  \"availableCopies\": 9,\n  \"genre\": \"SCIENCE_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+            "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+          }
+        }
+      ]
+    },
+    {
+      "name": "2. Get All Books",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books", "host": ["{{base_url}}"], "path": ["books"] }
+      }
+    },
+    {
+      "name": "3. Get Book By ID",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books/{{bookId}}", "host": ["{{base_url}}"], "path": ["books", "{{bookId}}"] }
+      }
+    },
+    {
+      "name": "4. Update Book By ID",
+      "request": {
+        "method": "PUT",
+        "header": [ { "key": "Content-Type", "value": "application/json" } ],
+        "body": { "mode": "raw", "raw": "{\n  \"title\": \"Effective Java - 3rd Edition\",\n  \"author\": \"Joshua Bloch\",\n  \"publication\": \"Prentice Hall\",\n  \"publicationYear\": 2018,\n  \"availableCopies\": 10,\n  \"genre\": \"NON_FICTION\"\n}", "options": { "raw": { "language": "json" } } },
+        "url": { "raw": "{{base_url}}/books/{{bookId}}", "host": ["{{base_url}}"], "path": ["books", "{{bookId}}"] }
+      }
+    },
+    {
+      "name": "5. Delete Book By ID",
+      "request": {
+        "method": "DELETE",
+        "url": { "raw": "{{base_url}}/books/{{bookId}}", "host": ["{{base_url}}"], "path": ["books", "{{bookId}}"] }
+      }
+    },
+    {
+      "name": "6. Find By Author",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books/author/{{authorName}}", "host": ["{{base_url}}"], "path": ["books", "author", "{{authorName}}"] }
+      }
+    },
+    {
+      "name": "7. Find By Genre",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books/genre/{{genre}}", "host": ["{{base_url}}"], "path": ["books", "genre", "{{genre}}"] }
+      }
+    },
+    {
+      "name": "8. Find By Publication",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books/publication/{{publication}}", "host": ["{{base_url}}"], "path": ["books", "publication", "{{publication}}"] }
+      }
+    },
+    {
+      "name": "9. Publication Summary",
+      "request": {
+        "method": "GET",
+        "url": { "raw": "{{base_url}}/books/publication/{{publication}}/summary", "host": ["{{base_url}}"], "path": ["books", "publication", "{{publication}}", "summary"] }
+      }
+    }
+  ],
+  "variable": [
+    { "key": "base_url", "value": "http://localhost:8080/api", "type": "string" },
+    { "key": "bookId", "value": "1", "type": "string" },
+    { "key": "authorName", "value": "Joshua Bloch", "type": "string" },
+    { "key": "genre", "value": "NON_FICTION", "type": "string" },
+    { "key": "publication", "value": "Prentice Hall", "type": "string" }
+  ]
+}

@@ -55,7 +55,8 @@ public class BookService {
     public List<Book> findByAuthor(String authorName) {
         return bookRepository.findAll()
                 .stream()
-                .filter(book -> book.getAuthor().equalsIgnoreCase(authorName))
+                // guard against null author in the entity to avoid NPE
+                .filter(book -> book.getAuthor() != null && book.getAuthor().equalsIgnoreCase(authorName))
                 .toList();
     }
 
@@ -71,7 +72,8 @@ public class BookService {
     public List<Book> findByPublication(String publication) {
         return bookRepository.findAll()
                 .stream()
-                .filter(book -> book.getPublication().equalsIgnoreCase(publication))
+                // guard against null publication in the entity to avoid NPE
+                .filter(book -> book.getPublication() != null && book.getPublication().equalsIgnoreCase(publication))
                 .toList();
     }
 
@@ -83,7 +85,8 @@ public class BookService {
         long totalBooks = books.size();
 
         int totalCopies = books.stream()
-                .mapToInt(Book::getAvailableCopies)
+                // treat null availableCopies as 0 to avoid NPE from unboxing
+                .mapToInt(book -> book.getAvailableCopies() != null ? book.getAvailableCopies() : 0)
                 .sum();
 
         return new PublicationSummaryDTO(publication, totalBooks, totalCopies);
